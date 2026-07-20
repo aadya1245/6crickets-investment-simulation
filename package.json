@@ -1,0 +1,10 @@
+{
+  "name": "6crickets-investment-simulation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "simulate": "node src/simulate.js",
+    "test": "node --test"
+  }
+}
