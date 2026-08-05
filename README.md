@@ -1,6 +1,6 @@
-# 6crickets investment simulation
+# Investment outcomes simulation
 
-This project answers the Phase 2 coding exercise with a reproducible Monte Carlo simulation. It invests $1 for 10, 20, 30, 40, or 50 years and estimates the requested 1%, 5%, 20%, 50%, 80%, 95%, and 99% final-value percentiles from 10,001 trials.
+This project uses a reproducible Monte Carlo simulation to explore long-term investment outcomes. It invests $1 for 10, 20, 30, 40, or 50 years and estimates the 1%, 5%, 20%, 50%, 80%, 95%, and 99% final-value percentiles from 10,001 trials.
 
 The three strategies are:
 
